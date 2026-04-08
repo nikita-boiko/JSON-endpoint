@@ -1,0 +1,9 @@
+aiosqlite
+
+fastapi
+
+pydantic
+
+SQLAlchemy
+
+uvicorn
